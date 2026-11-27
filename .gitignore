@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/builds/
+/builds/*
+!/builds/windows/
+/builds/windows/*
+!/builds/windows/MD8-full.zip
+!/builds/windows/MD8-tiny.zip
